@@ -1,0 +1,11 @@
+# Ignore backup files
+*.tar.gz
+*.bak
+
+# Ignore secrets
+*.key
+*.pem
+secret*.conf
+
+# Ignore logs
+*.log
