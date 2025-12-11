@@ -1,0 +1,10 @@
+Security Implementation Summary:
+1. AWS Security Groups
+   - SSH: Only from bastion
+   - Webmin (10000): Only from Tailscale VPN
+2. Tailscale VPN
+   - Mesh network: 100.64.0.0/10
+   - OAuth2 authentication
+3. Webmin Configuration
+   - HTTPS only
+   - Restricted access
